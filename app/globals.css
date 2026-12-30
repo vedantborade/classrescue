@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter), "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --color-paper: #FAFAF9;
+  --color-ink: #0F172A;
+  --color-accent: #4F46E5;
+  --color-affected: #DC2626;
+  --color-changed: #B45309;
+  --color-ok: #15803D;
+}
+
+:focus-visible {
+  outline: 2px solid #4F46E5;
+  outline-offset: 2px;
+}
+
+html {
+  background-color: #FAFAF9;
+  color: #0F172A;
+}
+
+/* Prevent horizontal overflow on 360px mobile screens */
+body {
+  overflow-x: clip;
+}

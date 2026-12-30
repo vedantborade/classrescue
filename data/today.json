@@ -1,0 +1,26 @@
+{
+  "periods": [
+    {"id":"P1","start":"10:00","end":"11:00"},
+    {"id":"P2","start":"11:00","end":"12:00"},
+    {"id":"P3","start":"12:00","end":"13:00"}
+  ],
+  "teachers": [
+    {"id":"patil","name":"Patil","free":[]},
+    {"id":"kulkarni","name":"Kulkarni","free":["P3"]},
+    {"id":"joshi","name":"Joshi","free":["P1","P2"]},
+    {"id":"deshmukh","name":"Deshmukh","free":["P2","P3"]}
+  ],
+  "rooms": [
+    {"id":"r301","name":"Room 301","type":"classroom","free":[]},
+    {"id":"r302","name":"Room 302","type":"classroom","free":[]},
+    {"id":"r303","name":"Room 303","type":"classroom","free":["P1","P2","P3"]},
+    {"id":"lab1","name":"Lab 1","type":"lab","free":["P3"]},
+    {"id":"lab2","name":"Lab 2","type":"lab","free":[]}
+  ],
+  "sessions": [
+    {"id":"s1","period":"P1","class":"SY-A","subject":"DSA","teacher":"patil","room":"r301","needsLab":false},
+    {"id":"s2","period":"P2","class":"SY-A","subject":"DBMS Lab","teacher":"kulkarni","room":"lab2","needsLab":true},
+    {"id":"s3","period":"P2","class":"SY-B","subject":"DSA","teacher":"patil","room":"r302","needsLab":false},
+    {"id":"s4","period":"P3","class":"SY-B","subject":"Maths","teacher":"joshi","room":"r302","needsLab":false}
+  ]
+}
