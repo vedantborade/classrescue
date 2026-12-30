@@ -1,5 +1,7 @@
 # ClassRescue
 
+[![CI](https://github.com/vedantborade/classrescue/actions/workflows/ci.yml/badge.svg)](https://github.com/vedantborade/classrescue/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 > **Today’s timetable, repaired with proof.**
 
 ClassRescue helps a college timetable coordinator respond to sudden teacher absences or room/lab outages under time pressure — without creating new clashes, while keeping earlier fixes intact, and generating ready-to-send student notices.
